@@ -1,0 +1,27 @@
+{
+  "name": "redis-client-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Redis client reliability & failover auditor (error listeners, KEYS *, FLUSHALL, connectTimeout, PubSub duplicate() leaks, TTLs, TLS rediss://) with SKILL.md, MCP, SARIF, and GitHub Action.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Mahdi Karray <mahdii.karray@gmail.com> (https://github.com/mahdikarray)",
+  "homepage": "https://github.com/mahdikarray/redis-client-audit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahdikarray/redis-client-audit.git"
+  },
+  "bin": {
+    "redis-client-audit": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/scanner.mjs"
+  },
+  "files": ["src/", "skills/", "action.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "scan:fixtures": "node src/cli.mjs scan fixtures/patched --format text --fail-on medium",
+    "check": "npm test && npm run scan:fixtures"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "keywords": ["redis", "node-redis", "ioredis", "nodejs", "reliability", "failover", "pubsub", "agent-skills", "mcp", "sarif", "github-action", "zero-dependency"]
+}

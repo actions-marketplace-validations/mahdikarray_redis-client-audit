@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="redis-client-audit banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1f0b10"/><stop offset="100%" stop-color="#2e1018"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f87171"/><stop offset="100%" stop-color="#fb923c"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="48" y="34" width="120" height="4" rx="2" fill="url(#bar)"/>
+  <text x="48" y="122" fill="#f8fafc" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="48" font-weight="700">redis-client-audit</text>
+  <text x="48" y="168" fill="#cbd5e1" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Node.js Redis client reliability &amp; failover auditor · Error handlers · Pub/Sub leaks · KEYS * · TLS</text>
+  <text x="48" y="232" fill="#fca5a5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16">REDIS-001..007 · connectTimeout · duplicate()/quit() · SCAN · EX TTL · rediss://</text>
+  <text x="48" y="268" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">7 rules · SARIF 2.1.0 · SKILL.md · stdio MCP · GitHub Action · Apache-2.0 · 0 runtime deps</text>
+</svg>
